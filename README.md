@@ -49,8 +49,8 @@ Needs Xcode Command Line Tools (`xcode-select --install`) and Python 3 — no Xc
 ```sh
 git clone https://github.com/dstudiolabs/ds-callrecorder.git
 cd ds-callrecorder
-bin/build.sh calls                # → build/calls/DS Telegram CallRecorder.app (this Mac’s architecture)
-bin/build.sh calls --universal    # arm64 + x86_64
+bin/build.sh calls               # → build/calls/DS Telegram CallRecorder.app
+bin/build.sh calls --universal   # arm64 + x86_64
 ```
 
 The first build also compiles `whisper-cli` from the [whisper.cpp](https://github.com/ggml-org/whisper.cpp) sources (`calls/tools/build-whisper.sh`, SHA-256 checked; `cmake` is fetched from pip into a temporary folder, Homebrew is not needed) and puts it into `Contents/MacOS`.
