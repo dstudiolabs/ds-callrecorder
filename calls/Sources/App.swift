@@ -6,7 +6,7 @@ import SwiftUI
 
 let SYMBOL = "phone.fill"
 let TAGLINE = "app.tagline"
-let FEED = "https://dstudio.com.ua/soft/calls/latest.json"
+let FEED = "https://dstudio.com.ua/soft/ds-callrecorder/latest.json"
 
 @main
 final class AppDelegate: NSObject, NSApplicationDelegate, KitMenuBarOwner {
