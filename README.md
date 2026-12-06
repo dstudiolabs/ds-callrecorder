@@ -37,7 +37,9 @@ The app is signed with a Developer ID and notarized by Apple.
 **Homebrew:**
 
 ```sh
-brew install --cask dstudiolabs/tap/ds-callrecorder
+brew tap dstudiolabs/tap
+brew trust dstudiolabs/tap   # Homebrew 5 asks to trust third-party taps once
+brew install --cask ds-callrecorder
 ```
 
 Requires macOS 14.2 or later, Apple Silicon or Intel.
@@ -76,7 +78,7 @@ the build if a string is missing in any language.
 **DS Telegram CallRecorder** — Сам записує дзвінки Telegram двома доріжками: ви окремо, співрозмовник окремо. Прибирає луну й робить розшифровку — хто що сказав і коли. Усе на вашому Mac.
 
 - Завантажити: [DS-CallRecorder.dmg](https://github.com/dstudiolabs/ds-callrecorder/releases/latest/download/DS-CallRecorder.dmg) (або [.zip](https://github.com/dstudiolabs/ds-callrecorder/releases/latest/download/DS-CallRecorder.zip)), macOS 14.2+, Apple Silicon і Intel.
-- Через Homebrew: `brew install --cask dstudiolabs/tap/ds-callrecorder`
+- Через Homebrew: `brew tap dstudiolabs/tap && brew trust dstudiolabs/tap && brew install --cask ds-callrecorder`
 - Сторінка програми: <https://dstudio.com.ua/soft/ds-callrecorder/>
 
 Безкоштовно, відкритий код (MIT). Працює на вашому Mac, без наших серверів.
