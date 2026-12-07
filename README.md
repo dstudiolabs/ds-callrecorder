@@ -10,12 +10,12 @@ Records Telegram calls automatically on two tracks: you and the other person sep
 **Download for macOS:** [DS-CallRecorder.dmg](https://github.com/dstudiolabs/ds-callrecorder/releases/latest/download/DS-CallRecorder.dmg) · **for Windows:** [DS-CallRecorder-Setup.exe](https://github.com/dstudiolabs/ds-callrecorder/releases/latest/download/DS-CallRecorder-Setup.exe) · [all files](https://github.com/dstudiolabs/ds-callrecorder/releases)
 
 <p align="center">
-  <img src="docs/en-07-settings-components.png" width="54.3%" alt="DS Telegram CallRecorder — settings: components" title="DS Telegram CallRecorder — settings: components">
-  <img src="docs/en-01-onboarding-welcome.png" width="41.7%" alt="DS Telegram CallRecorder — first-run setup: welcome" title="DS Telegram CallRecorder — first-run setup: welcome">
+  <img src="docs/en-07-settings-components.png" width="49.1%" alt="DS Telegram CallRecorder — settings: components" title="DS Telegram CallRecorder — settings: components">
+  <img src="docs/en-01-onboarding-welcome.png" width="37.6%" alt="DS Telegram CallRecorder — first-run setup: welcome" title="DS Telegram CallRecorder — first-run setup: welcome">
 </p>
 <p align="center">
-  <img src="docs/en-12-panel-recording.png" width="26.8%" alt="DS Telegram CallRecorder — menu bar panel (recording)" title="DS Telegram CallRecorder — menu bar panel (recording)">
-  <img src="docs/en-11-panel-idle.png" width="26.8%" alt="DS Telegram CallRecorder — menu bar panel (idle)" title="DS Telegram CallRecorder — menu bar panel (idle)">
+  <img src="docs/en-12-panel-recording.png" width="22.8%" alt="DS Telegram CallRecorder — menu bar panel (recording)" title="DS Telegram CallRecorder — menu bar panel (recording)">
+  <img src="docs/en-11-panel-idle.png" width="22.8%" alt="DS Telegram CallRecorder — menu bar panel (idle)" title="DS Telegram CallRecorder — menu bar panel (idle)">
 </p>
 
 The app notices a Telegram call on its own and records it on two tracks: you on one, the other person on the other. Afterwards you get clean audio and a transcript showing who said what, minute by minute.
